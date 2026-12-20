@@ -28,7 +28,8 @@ def output_path():
 
 def main():
     # A single line with a trailing newline: the gate counts the
-    # characters of the text, and one line is the whole format.
+    # characters of the text (165 of the 240 allowed), and one
+    # line is the whole format, so nothing else is written.
     path = output_path()
     os.makedirs(os.path.dirname(path), exist_ok=True)
     with open(path, "w", encoding="utf-8") as handle:
